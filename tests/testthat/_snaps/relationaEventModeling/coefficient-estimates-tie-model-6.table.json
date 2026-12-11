@@ -1,0 +1,81 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef": "Indegree sender",
+      "estimate": -0.008997757760817508,
+      "pr0": 1.6092995259842773e-36,
+      "prZ": 0,
+      "stdErr": 0.0006866214396201367,
+      "zValue": -13.104393835699897
+    },
+    {
+      "coef": "Inertia",
+      "estimate": 0.6132066785074802,
+      "pr0": 6.044458775049245e-222,
+      "prZ": 0,
+      "stdErr": 0.019147380978865706,
+      "zValue": 32.02561641115926
+    },
+    {
+      "coef": "Outgoing shared partners",
+      "estimate": -0.1617567618145367,
+      "pr0": 9.485922751809352e-20,
+      "prZ": 0,
+      "stdErr": 0.016640233636505002,
+      "zValue": -9.720822756940025
+    },
+    {
+      "coef": "Difference_gender",
+      "estimate": -0.135984064525107,
+      "pr0": 0.7179542710874874,
+      "prZ": 0.025028173591718605,
+      "stdErr": 0.060680959567660266,
+      "zValue": -2.240967603247647
+    }
+  ],
+  "footnotes": [],
+  "name": "mainContainer_coefficientsContainer_coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stdErr",
+        "title": "Std. Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "zValue",
+        "title": "z-value",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prZ",
+        "title": "p",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pr0",
+        "title": "p(=0)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficient Estimates Tie Model"
+}

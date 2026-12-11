@@ -1,0 +1,88 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 983,
+      "estimate": 8407.925589985494,
+      "fitmeasure": "Null deviance",
+      "pvalue": ""
+    },
+    {
+      "df": 979,
+      "estimate": 7367.072819422463,
+      "fitmeasure": "Residual deviance",
+      "pvalue": ""
+    },
+    {
+      "df": 4,
+      "estimate": 1040.8527705630313,
+      "fitmeasure": "Chi^2",
+      "pvalue": 0
+    },
+    {
+      "df": "",
+      "estimate": 7375.072819422463,
+      "fitmeasure": "AIC",
+      "pvalue": ""
+    },
+    {
+      "df": "",
+      "estimate": 7375.113719217964,
+      "fitmeasure": "AICC",
+      "pvalue": ""
+    },
+    {
+      "df": "",
+      "estimate": 7394.635255903052,
+      "fitmeasure": "BIC",
+      "pvalue": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Simultaneous events are joined. Event history is considered as full."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The model is tie-oriented directed with full riskset. The event sequence is ordered only."
+    }
+  ],
+  "name": "mainContainer_modelFitContainer_modelFitTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "fitmeasure",
+        "title": "Statistic",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pvalue",
+        "title": "p",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Fit Tie Model"
+}

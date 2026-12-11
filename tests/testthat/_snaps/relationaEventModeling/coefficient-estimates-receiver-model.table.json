@@ -1,0 +1,89 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef": "Inertia",
+      "estimate": -0.09572156426644346,
+      "pr0": 0.8778924016194445,
+      "prZ": 0.3711862874572729,
+      "stdErr": 0.1070407519811194,
+      "zValue": -0.8942534735119154
+    },
+    {
+      "coef": "Average_age",
+      "estimate": -0.09620827533090467,
+      "pr0": 0.8990771415339915,
+      "prZ": 0.5425101021492724,
+      "stdErr": 0.1579718529669243,
+      "zValue": -0.6090216296383413
+    },
+    {
+      "coef": "Difference_age",
+      "estimate": -0.6493356349315798,
+      "pr0": 0.6742375549172969,
+      "prZ": 0.06969860908744807,
+      "stdErr": 0.35798466799428724,
+      "zValue": -1.8138643718170129
+    },
+    {
+      "coef": "Average_age:Inertia",
+      "estimate": -0.013383706029056287,
+      "pr0": 0.9140353603192712,
+      "prZ": 0.8960634506791181,
+      "stdErr": 0.10245055230439486,
+      "zValue": -0.13063576259980944
+    },
+    {
+      "coef": "Difference_age:Inertia",
+      "estimate": -0.09643020370383544,
+      "pr0": 0.9045693621829803,
+      "prZ": 0.6193277747120833,
+      "stdErr": 0.19410137891812218,
+      "zValue": -0.496803290328569
+    }
+  ],
+  "footnotes": [],
+  "name": "mainContainer_coefficientsContainer_coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stdErr",
+        "title": "Std. Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "zValue",
+        "title": "z-value",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prZ",
+        "title": "p",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pr0",
+        "title": "p(=0)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficient Estimates Receiver Model"
+}
