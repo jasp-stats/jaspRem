@@ -1,0 +1,57 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef": "baseline",
+      "estimate": -6.549022557589438,
+      "pr0": 0,
+      "prZ": 0,
+      "stdErr": 0.0318950466054745,
+      "zValue": -205.33039623981475
+    }
+  ],
+  "footnotes": [],
+  "name": "mainContainer_coefficientsContainer_coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stdErr",
+        "title": "Std. Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "zValue",
+        "title": "z-value",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prZ",
+        "title": "p",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pr0",
+        "title": "p(=0)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficient Estimates Tie Model"
+}

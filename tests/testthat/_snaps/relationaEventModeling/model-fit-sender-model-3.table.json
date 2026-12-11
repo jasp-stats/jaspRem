@@ -1,0 +1,73 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 115,
+      "estimate": 2023.935066338695,
+      "fitmeasure": "Null deviance",
+      "pvalue": ""
+    },
+    {
+      "df": 109,
+      "estimate": 2012.9538540372068,
+      "fitmeasure": "Residual deviance",
+      "pvalue": ""
+    },
+    {
+      "df": 6,
+      "estimate": 10.981212301488085,
+      "fitmeasure": "Chi^2",
+      "pvalue": 0.08895882734407956
+    },
+    {
+      "df": "",
+      "estimate": 2024.9538540372068,
+      "fitmeasure": "AIC",
+      "pvalue": ""
+    },
+    {
+      "df": "",
+      "estimate": 2025.7316318149847,
+      "fitmeasure": "AICC",
+      "pvalue": ""
+    },
+    {
+      "df": "",
+      "estimate": 2041.4234468073864,
+      "fitmeasure": "BIC",
+      "pvalue": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "mainContainer_modelFitContainer_modelFitTableSender",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "fitmeasure",
+        "title": "Statistic",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pvalue",
+        "title": "p",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Fit Sender Model"
+}

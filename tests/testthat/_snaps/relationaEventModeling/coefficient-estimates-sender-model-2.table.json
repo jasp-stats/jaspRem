@@ -1,0 +1,97 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef": "baseline",
+      "estimate": -8.179813863853193,
+      "pr0": 4.854282665131452e-268,
+      "prZ": 0,
+      "stdErr": 0.23268824993055423,
+      "zValue": -35.15353210269301
+    },
+    {
+      "coef": "Indegree sender",
+      "estimate": 0.01475228102377757,
+      "pr0": 0.8695683754790525,
+      "prZ": 0.3295573421571829,
+      "stdErr": 0.015130453356723063,
+      "zValue": 0.975005882240967
+    },
+    {
+      "coef": "Outdegree sender",
+      "estimate": 1.4288430546627193,
+      "pr0": 0.8430576299360565,
+      "prZ": 0.23965556894179185,
+      "stdErr": 1.2151595232937749,
+      "zValue": 1.1758481312722961
+    },
+    {
+      "coef": "Send_sex",
+      "estimate": 0.5879799043531131,
+      "pr0": 0.49125496432469945,
+      "prZ": 0.02821471614564719,
+      "stdErr": 0.26795932044426696,
+      "zValue": 2.194287936610167
+    },
+    {
+      "coef": "Send_extraversion",
+      "estimate": -0.24203365756587408,
+      "pr0": 0.8407305208644911,
+      "prZ": 0.2338013136449799,
+      "stdErr": 0.20328307104545656,
+      "zValue": -1.1906237756106726
+    },
+    {
+      "coef": "Send_extraversion:Indegree sender",
+      "estimate": 0.022689306862327167,
+      "pr0": 0.8228146400020337,
+      "prZ": 0.19574190739858754,
+      "stdErr": 0.017537240841063756,
+      "zValue": 1.2937785976685545
+    }
+  ],
+  "footnotes": [],
+  "name": "mainContainer_coefficientsContainer_coefficientsTableSender",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stdErr",
+        "title": "Std. Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "zValue",
+        "title": "z-value",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prZ",
+        "title": "p",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pr0",
+        "title": "p(=0)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficient Estimates Sender Model"
+}

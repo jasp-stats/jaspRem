@@ -1,0 +1,89 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef": "baseline",
+      "estimate": -6.117834577093437,
+      "pr0": 0,
+      "prZ": 0,
+      "stdErr": 0.14090503098979457,
+      "zValue": -43.418141524957605
+    },
+    {
+      "coef": "Inertia",
+      "estimate": 96.2698809101258,
+      "pr0": 5.5307530247338427e-45,
+      "prZ": 0,
+      "stdErr": 6.632167209956565,
+      "zValue": 14.515599179345223
+    },
+    {
+      "coef": "Difference_age",
+      "estimate": -0.025687998673649678,
+      "pr0": 0.016909337617609797,
+      "prZ": 0.00010658770903804182,
+      "stdErr": 0.006629016404148005,
+      "zValue": -3.875084493315752
+    },
+    {
+      "coef": "Tie_team4_social_dyadic",
+      "estimate": -0.019142751093223692,
+      "pr0": 0.9676026728152327,
+      "prZ": 0.7553160842314823,
+      "stdErr": 0.061426353844978236,
+      "zValue": -0.311637430760326
+    },
+    {
+      "coef": "Difference_age:Inertia",
+      "estimate": 1.23617613625339,
+      "pr0": 0.5710713081674785,
+      "prZ": 0.011950741784273466,
+      "stdErr": 0.49179597027744326,
+      "zValue": 2.5135954968398986
+    }
+  ],
+  "footnotes": [],
+  "name": "mainContainer_coefficientsContainer_coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stdErr",
+        "title": "Std. Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "zValue",
+        "title": "z-value",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prZ",
+        "title": "p",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pr0",
+        "title": "p(=0)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficient Estimates Tie Model"
+}

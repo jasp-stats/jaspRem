@@ -1,0 +1,81 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef": "baseline",
+      "estimate": -9.79753342876852,
+      "pr0": 0,
+      "prZ": 0,
+      "stdErr": 0.11724248294390881,
+      "zValue": -83.56641025297853
+    },
+    {
+      "coef": "Difference_age",
+      "estimate": -0.6426204572775019,
+      "pr0": 0.3595637094489341,
+      "prZ": 0.015145625004161278,
+      "stdErr": 0.2645750174996343,
+      "zValue": -2.428878067742697
+    },
+    {
+      "coef": "Average_extraversion",
+      "estimate": -0.06915027761644431,
+      "pr0": 0.8913117364744003,
+      "prZ": 0.46388217030698,
+      "stdErr": 0.09440706527570115,
+      "zValue": -0.7324693063437749
+    },
+    {
+      "coef": "Tie_dy1",
+      "estimate": -0.173130178357087,
+      "pr0": 0.782395466695859,
+      "prZ": 0.139309465706688,
+      "stdErr": 0.11710903401364464,
+      "zValue": -1.4783674019283193
+    }
+  ],
+  "footnotes": [],
+  "name": "mainContainer_coefficientsContainer_coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stdErr",
+        "title": "Std. Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "zValue",
+        "title": "z-value",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prZ",
+        "title": "p",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pr0",
+        "title": "p(=0)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficient Estimates Tie Model"
+}
