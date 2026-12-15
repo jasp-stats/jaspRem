@@ -1,0 +1,100 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef": "baseline",
+      "est": null,
+      "input.est": -9.863843583561778,
+      "nonzero": true,
+      "shrunk.lower": -10.16253021297055,
+      "shrunk.mean": -9.843183137616366,
+      "shrunk.median": -9.843183137616366,
+      "shrunk.mode": -9.8028990278246,
+      "shrunk.upper": -9.539515916392684
+    },
+    {
+      "coef": "Inertia",
+      "est": null,
+      "input.est": 0.04012783059292438,
+      "nonzero": false,
+      "shrunk.lower": -0.17716235562021385,
+      "shrunk.mean": 0.03170629788849756,
+      "shrunk.median": 0.03170629788849756,
+      "shrunk.mode": 0.00647003474545782,
+      "shrunk.upper": 0.2626924066387102
+    },
+    {
+      "coef": "Indegree sender",
+      "est": null,
+      "input.est": 0.011527236757809846,
+      "nonzero": false,
+      "shrunk.lower": -0.03319471427074211,
+      "shrunk.mean": 0.009010761756079153,
+      "shrunk.median": 0.009010761756079153,
+      "shrunk.mode": 0.003332189992090742,
+      "shrunk.upper": 0.05366753089804374
+    }
+  ],
+  "footnotes": [],
+  "name": "mainContainer_regContainer_regTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "est",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "shrunk.mean",
+        "title": "Shrunk Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "shrunk.median",
+        "title": "Shrunk Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "shrunk.mode",
+        "title": "Shrunk Mode",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "shrunk.lower",
+        "overTitle": "Shrunk 95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "shrunk.upper",
+        "overTitle": "Shrunk 95% CI",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "name": "nonzero",
+        "title": "≠0",
+        "type": "string"
+      },
+      {
+        "name": "input.est",
+        "title": "input.est",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Regularization Results Tie Model"
+}

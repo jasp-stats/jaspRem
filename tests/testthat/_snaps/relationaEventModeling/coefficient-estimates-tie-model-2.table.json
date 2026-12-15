@@ -1,0 +1,145 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef": "baseline",
+      "estimate": -6.884752757939199,
+      "pr0": 3.335265300845199e-136,
+      "prZ": 0,
+      "stdErr": 0.27412446086661885,
+      "zValue": -25.115426533530417
+    },
+    {
+      "coef": "inertia",
+      "estimate": 1.8825064655970216,
+      "pr0": 0.017745426874758597,
+      "prZ": 0.00011228324931877864,
+      "stdErr": 0.4873942286437609,
+      "zValue": 3.862389734969463
+    },
+    {
+      "coef": "Incoming shared partners(type)",
+      "estimate": 0.002467140372681662,
+      "pr0": 8.078158565785973e-57,
+      "prZ": 0,
+      "stdErr": 0.00015149607586840394,
+      "zValue": 16.285176751539936
+    },
+    {
+      "coef": "Outgoing two-path",
+      "estimate": 0.5481419699556058,
+      "pr0": 1.138662027254924e-88,
+      "prZ": 0,
+      "stdErr": 0.02700875749692323,
+      "zValue": 20.294971733447895
+    },
+    {
+      "coef": "Maximum_gender",
+      "estimate": 0.10087905115374693,
+      "pr0": 0.9528629674522832,
+      "prZ": 0.34880912165239186,
+      "stdErr": 0.10767303605340599,
+      "zValue": 0.9369017058617235
+    },
+    {
+      "coef": "Minimum_gender",
+      "estimate": -0.06385208396735534,
+      "pr0": 0.9212152835102245,
+      "prZ": 0.16016583763254988,
+      "stdErr": 0.04546204789112501,
+      "zValue": -1.4045140271787093
+    },
+    {
+      "coef": "Difference_age",
+      "estimate": -0.05047757892315537,
+      "pr0": 7.340231261441671e-09,
+      "prZ": 2.7455593354375196e-11,
+      "stdErr": 0.007579660358905356,
+      "zValue": -6.659609604254783
+    },
+    {
+      "coef": "Tie_team4_advice_dyadic",
+      "estimate": 0.07044514277923238,
+      "pr0": 0.9306105423752238,
+      "prZ": 0.19249771119305525,
+      "stdErr": 0.054054444761603995,
+      "zValue": 1.303225721583418
+    },
+    {
+      "coef": "Tie_team4_social_dyadic",
+      "estimate": -0.3290210211900087,
+      "pr0": 0.0016305172359171328,
+      "prZ": 8.942097429187612e-06,
+      "stdErr": 0.07408230115437822,
+      "zValue": -4.441290511540269
+    },
+    {
+      "coef": "Minimum_gender:Incoming shared partners(type)",
+      "estimate": 0.000332546512347564,
+      "pr0": 0.7183270071216641,
+      "prZ": 0.025081463385397296,
+      "stdErr": 0.0001484486065012007,
+      "zValue": 2.2401457324887333
+    },
+    {
+      "coef": "Difference_age:inertia",
+      "estimate": -0.021141692719793305,
+      "pr0": 0.927509998927028,
+      "prZ": 0.18062195146259863,
+      "stdErr": 0.015791022994792035,
+      "zValue": -1.3388425010061697
+    },
+    {
+      "coef": "Tie_team4_advice_dyadic:inertia",
+      "estimate": 0.4004945755157308,
+      "pr0": 0.24111148538876664,
+      "prZ": 0.0024416655651233743,
+      "stdErr": 0.1321555567168927,
+      "zValue": 3.030478516871458
+    }
+  ],
+  "footnotes": [],
+  "name": "mainContainer_coefficientsContainer_coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stdErr",
+        "title": "Std. Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "zValue",
+        "title": "z-value",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prZ",
+        "title": "p",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pr0",
+        "title": "p(=0)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficient Estimates Tie Model"
+}

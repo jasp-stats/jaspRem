@@ -1,0 +1,73 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef": "baseline",
+      "estimate": -9.863843583561778,
+      "pr0": 0,
+      "prZ": 0,
+      "stdErr": 0.1638246192707522,
+      "zValue": -60.20977571911733
+    },
+    {
+      "coef": "Inertia",
+      "estimate": 0.04012783059292438,
+      "pr0": 0.9104650249126074,
+      "prZ": 0.744419920394007,
+      "stdErr": 0.12308929174967757,
+      "zValue": 0.3260058614565023
+    },
+    {
+      "coef": "Indegree sender",
+      "estimate": 0.011527236757809846,
+      "pr0": 0.9052722498783391,
+      "prZ": 0.6311721039002434,
+      "stdErr": 0.024011186925112272,
+      "zValue": 0.4800777568290055
+    }
+  ],
+  "footnotes": [],
+  "name": "mainContainer_coefficientsContainer_coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stdErr",
+        "title": "Std. Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "zValue",
+        "title": "z-value",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prZ",
+        "title": "p",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pr0",
+        "title": "p(=0)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficient Estimates Tie Model"
+}

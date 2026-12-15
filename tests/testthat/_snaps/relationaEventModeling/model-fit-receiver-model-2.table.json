@@ -1,0 +1,88 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 115,
+      "estimate": 277.9749185880835,
+      "fitmeasure": "Null deviance",
+      "pvalue": ""
+    },
+    {
+      "df": 110,
+      "estimate": 240.22772188863973,
+      "fitmeasure": "Residual deviance",
+      "pvalue": ""
+    },
+    {
+      "df": 5,
+      "estimate": 37.74719669944375,
+      "fitmeasure": "Chi^2",
+      "pvalue": 4.2411605427616905e-07
+    },
+    {
+      "df": "",
+      "estimate": 250.22772188863973,
+      "fitmeasure": "AIC",
+      "pvalue": ""
+    },
+    {
+      "df": "",
+      "estimate": 250.77818060423607,
+      "fitmeasure": "AICC",
+      "pvalue": ""
+    },
+    {
+      "df": "",
+      "estimate": 263.95238253045596,
+      "fitmeasure": "BIC",
+      "pvalue": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Simultaneous events are split. Event history is considered as full."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The model is actor-oriented with active riskset. The event sequence is time-sensitive."
+    }
+  ],
+  "name": "mainContainer_modelFitContainer_modelFitTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "fitmeasure",
+        "title": "Statistic",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pvalue",
+        "title": "p",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Fit Receiver Model"
+}

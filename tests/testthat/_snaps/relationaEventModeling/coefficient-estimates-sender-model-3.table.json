@@ -1,0 +1,73 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef": "baseline",
+      "estimate": 1.179218798935014,
+      "pr0": 4.5869839829769845e-08,
+      "prZ": 1.7880674718639966e-10,
+      "stdErr": 0.18487340130019067,
+      "zValue": 6.378520601891462
+    },
+    {
+      "coef": "Indegree sender",
+      "estimate": -0.009900592281209153,
+      "pr0": 6.340516655077032e-33,
+      "prZ": 0,
+      "stdErr": 0.0007948058735255186,
+      "zValue": -12.456616906079365
+    },
+    {
+      "coef": "Send_age",
+      "estimate": -0.025902563085422013,
+      "pr0": 2.554257528720769e-06,
+      "prZ": 1.1056092708017218e-08,
+      "stdErr": 0.00453343166542433,
+      "zValue": -5.713676745803011
+    }
+  ],
+  "footnotes": [],
+  "name": "mainContainer_coefficientsContainer_coefficientsTableSender",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stdErr",
+        "title": "Std. Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "zValue",
+        "title": "z-value",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prZ",
+        "title": "p",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pr0",
+        "title": "p(=0)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficient Estimates Sender Model"
+}

@@ -1,0 +1,133 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coef": "baseline",
+      "est": null,
+      "input.est": -8.179813863853193,
+      "nonzero": true,
+      "shrunk.lower": -8.441955677476964,
+      "shrunk.mean": -7.962443748892738,
+      "shrunk.median": -7.962443748892738,
+      "shrunk.mode": -7.863057766624958,
+      "shrunk.upper": -7.603070645352683
+    },
+    {
+      "coef": "Indegree sender",
+      "est": null,
+      "input.est": 0.01475228102377757,
+      "nonzero": false,
+      "shrunk.lower": -0.018610909734733443,
+      "shrunk.mean": 0.006810537427274301,
+      "shrunk.median": 0.006810537427274301,
+      "shrunk.mode": 0.0014093106500710287,
+      "shrunk.upper": 0.03993290834508883
+    },
+    {
+      "coef": "Outdegree sender",
+      "est": null,
+      "input.est": 1.4288430546627193,
+      "nonzero": false,
+      "shrunk.lower": -0.5158763750753541,
+      "shrunk.mean": 0.6030027096415612,
+      "shrunk.median": 0.6030027096415612,
+      "shrunk.mode": 0.03469836481394761,
+      "shrunk.upper": 2.888922145553451
+    },
+    {
+      "coef": "Send_sex",
+      "est": null,
+      "input.est": 0.5879799043531131,
+      "nonzero": false,
+      "shrunk.lower": -0.0732321706903958,
+      "shrunk.mean": 0.3274789347429834,
+      "shrunk.median": 0.3274789347429834,
+      "shrunk.mode": 0.035550879958707315,
+      "shrunk.upper": 0.9589114309597634
+    },
+    {
+      "coef": "Send_extraversion",
+      "est": null,
+      "input.est": -0.24203365756587408,
+      "nonzero": false,
+      "shrunk.lower": -0.5477384676969702,
+      "shrunk.mean": -0.1729316977955381,
+      "shrunk.median": -0.1729316977955381,
+      "shrunk.mode": -0.014800933789732462,
+      "shrunk.upper": 0.06812102681282989
+    },
+    {
+      "coef": "Send_extraversion:Indegree sender",
+      "est": null,
+      "input.est": 0.022689306862327167,
+      "nonzero": false,
+      "shrunk.lower": -0.006622298916119061,
+      "shrunk.mean": 0.01669657152403159,
+      "shrunk.median": 0.01669657152403159,
+      "shrunk.mode": 0.015334809230042913,
+      "shrunk.upper": 0.04764812782399153
+    }
+  ],
+  "footnotes": [],
+  "name": "mainContainer_regContainer_regTableSender",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coef",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "est",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "shrunk.mean",
+        "title": "Shrunk Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "shrunk.median",
+        "title": "Shrunk Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "shrunk.mode",
+        "title": "Shrunk Mode",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "shrunk.lower",
+        "overTitle": "Shrunk 95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "shrunk.upper",
+        "overTitle": "Shrunk 95% CI",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "name": "nonzero",
+        "title": "≠0",
+        "type": "string"
+      },
+      {
+        "name": "input.est",
+        "title": "input.est",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Regularization Results Sender Model"
+}
