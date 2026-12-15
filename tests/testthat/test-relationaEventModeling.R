@@ -3,6 +3,8 @@
 #'
 context("Relational Event Modeling")
 
+fixturePath <- function(file) normalizePath(testthat::test_path(file), winslash = "/", mustWork = TRUE)
+
 
 # ----  baseline test tie model directed ----
 options <- jaspTools::analysisOptions("relationalEventModeling")
@@ -16,7 +18,7 @@ options$timepointInputUpper <- "Inf"
 options$regularization <- ""
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("team4_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("team4_events.csv"), options)
 
 test_that("Coefficient estimates tie model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTable"]][["data"]]
@@ -45,10 +47,10 @@ options$typeVariable <- "sensor"
 options$timepointInputUpper <- "Inf"
 options$regularization <- ""
 
-options$actorDataList <- list(list(actorData = testthat::test_path("team4_attributes_actor1.csv"), value = "#"),
-                              list(actorData = testthat::test_path("team4_attributes_actor2.csv"), value = "#2"))
-options$dyadDataList <- list(list(dyadData = testthat::test_path("team4_social_dyadic.csv"), value = "#"),
-                             list(dyadData = testthat::test_path("team4_advice_dyadic.csv"), value = "#2"))
+options$actorDataList <- list(list(actorData = fixturePath("team4_attributes_actor1.csv"), value = "#"),
+                              list(actorData = fixturePath("team4_attributes_actor2.csv"), value = "#2"))
+options$dyadDataList <- list(list(dyadData = fixturePath("team4_social_dyadic.csv"), value = "#"),
+                             list(dyadData = fixturePath("team4_advice_dyadic.csv"), value = "#2"))
 
 options$syncAnalysisBox <- TRUE
 options$exogenousEffectsTableActors <- list(
@@ -86,7 +88,7 @@ options$interactionEffects <- list(
 )
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("team4_events.csv"), options, makeTests = FALSE)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("team4_events.csv"), options, makeTests = FALSE)
 
 test_that("Coefficient estimates tie model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTable"]][["data"]]
@@ -137,7 +139,7 @@ options$timepointInputUpper <- "200"
 options$regularization <- ""
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("team4_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("team4_events.csv"), options)
 
 test_that("Coefficient estimates tie model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTable"]][["data"]]
@@ -169,8 +171,8 @@ options$eventDirection <- "undirected"
 options$syncAnalysisBox <- TRUE
 options$regularization <- ""
 
-options$actorDataList <- list(list(actorData = testthat::test_path("team4_attributes_actor2.csv"), value = "#"))
-options$dyadDataList <- list(list(dyadData = testthat::test_path("team4_social_dyadic.csv"), value = "#"))
+options$actorDataList <- list(list(actorData = fixturePath("team4_attributes_actor2.csv"), value = "#"))
+options$dyadDataList <- list(list(dyadData = fixturePath("team4_social_dyadic.csv"), value = "#"))
 
 options$syncAnalysisBox <- TRUE
 options$exogenousEffectsTableActors <- list(
@@ -193,7 +195,7 @@ options$interactionEffects <- list(
 )
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("team4_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("team4_events.csv"), options)
 
 test_that("Coefficient estimates tie model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTable"]][["data"]]
@@ -230,8 +232,8 @@ options$eventDirection <- "undirected"
 options$syncAnalysisBox <- TRUE
 options$regularization <- ""
 
-options$actorDataList <- list(list(actorData = testthat::test_path("team4_attributes_actor2.csv"), value = "#"))
-options$dyadDataList <- list(list(dyadData = testthat::test_path("team4_social_dyadic.csv"), value = "#"))
+options$actorDataList <- list(list(actorData = fixturePath("team4_attributes_actor2.csv"), value = "#"))
+options$dyadDataList <- list(list(dyadData = fixturePath("team4_social_dyadic.csv"), value = "#"))
 
 options$syncAnalysisBox <- TRUE
 options$exogenousEffectsTableActors <- list(
@@ -258,7 +260,7 @@ options$eventDirection <- "directed"
 options$riskset <- "active"
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("team4_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("team4_events.csv"), options)
 
 test_that("Coefficient estimates tie model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTable"]][["data"]]
@@ -310,10 +312,10 @@ options$endogenousEffects <- list(list(value = "indegreeSender", translatedName 
                                        endogenousEffectsConsiderType = "ignore")
                                   )
 
-options$actorDataList <- list(list(actorData = testthat::test_path("team4_attributes_actor1.csv"), value = "#"))
+options$actorDataList <- list(list(actorData = fixturePath("team4_attributes_actor1.csv"), value = "#"))
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("team4_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("team4_events.csv"), options)
 
 test_that("Coefficient estimates tie model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTable"]][["data"]]
@@ -349,8 +351,8 @@ options$eventDirection <- "undirected"
 options$syncAnalysisBox <- TRUE
 options$regularization <- ""
 
-options$actorDataList <- list(list(actorData = testthat::test_path("team4_attributes_actor2.csv"), value = "#"))
-options$dyadDataList <- list(list(dyadData = testthat::test_path("team4_social_dyadic.csv"), value = "#"))
+options$actorDataList <- list(list(actorData = fixturePath("team4_attributes_actor2.csv"), value = "#"))
+options$dyadDataList <- list(list(dyadData = fixturePath("team4_social_dyadic.csv"), value = "#"))
 
 options$syncAnalysisBox <- TRUE
 options$exogenousEffectsTableActors <- list(
@@ -378,7 +380,7 @@ options$riskset <- "active"
 options$eventSequence <- "timeSensitive"
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("team4_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("team4_events.csv"), options)
 
 test_that("Coefficient estimates tie model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTable"]][["data"]]
@@ -416,7 +418,7 @@ options$orientation <- "actor"
 options$regularization <- ""
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("history_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("history_events.csv"), options)
 
 test_that("Coefficient estimates sender model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTableSender"]][["data"]]
@@ -486,10 +488,10 @@ options$interactionEffectsSender <- list(
   list(includeInteractionEffectSender = TRUE, value = "send('extraversion') : Indegree sender")
 )
 
-options$actorDataList <- list(list(actorData = testthat::test_path("history_info_actor.csv"), value = "#"))
+options$actorDataList <- list(list(actorData = fixturePath("history_info_actor.csv"), value = "#"))
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("history_events.csv"), options, makeTests = F)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("history_events.csv"), options, makeTests = F)
 
 test_that("Coefficient Estimates Receiver Model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTable"]][["data"]]
@@ -578,7 +580,7 @@ test_that("Regularization Results Sender Model table results match", {
 # just use the same effects as before, plus:
 options$riskset <- "active"
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("history_events.csv"), options, makeTests = F)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("history_events.csv"), options, makeTests = F)
 
 test_that("Model Fit Receiver Model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_modelFitContainer"]][["collection"]][["mainContainer_modelFitContainer_modelFitTable"]][["data"]]
@@ -633,10 +635,10 @@ options$endogenousEffectsSender <- list(list(value = "indegreeSender", translate
                                              endogenousEffectsConsiderTypeSender = "ignore")
 )
 
-options$actorDataList <- list(list(actorData = testthat::test_path("team4_attributes_actor2.csv"), value = "#"))
+options$actorDataList <- list(list(actorData = fixturePath("team4_attributes_actor2.csv"), value = "#"))
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("team4_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("team4_events.csv"), options)
 
 test_that("Coefficient estimates sender model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTableSender"]][["data"]]
@@ -677,10 +679,10 @@ options$syncAnalysisBox <- TRUE
 options$timepointInputUpper <- "Inf"
 options$regularization <- ""
 
-options$actorDataList <- list(list(actorData = testthat::test_path("history_info_actor.csv"), value = "#"))
-options$dyadDataList <- list(list(dyadData = testthat::test_path("history_wide_dyadic.csv"), value = "#"),
-                             list(dyadData = testthat::test_path("history_long_dyadic1.csv"), value = "#2"),
-                             list(dyadData = testthat::test_path("history_long_dyadic2.csv"), value = "#4"))
+options$actorDataList <- list(list(actorData = fixturePath("history_info_actor.csv"), value = "#"))
+options$dyadDataList <- list(list(dyadData = fixturePath("history_wide_dyadic.csv"), value = "#"),
+                             list(dyadData = fixturePath("history_long_dyadic1.csv"), value = "#2"),
+                             list(dyadData = fixturePath("history_long_dyadic2.csv"), value = "#4"))
 options$exogenousEffectsTableActors <- list(
   list(difference = TRUE, value = "age"),
   list(average = TRUE, value = "extraversion"))
@@ -695,7 +697,7 @@ options$specifiedExogenousEffects <- list(list(exogenousEffectsAbsolute = TRUE, 
                                                value = "tie('dy1')"))
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("history_events.csv"), options, makeTests = F)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("history_events.csv"), options, makeTests = F)
 
 test_that("Coefficient Estimates Tie Model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTable"]][["data"]]
@@ -734,9 +736,9 @@ options$exogenousEffectsTableActors <- list(
 options$specifiedExogenousEffects <- list(
   list(exogenousEffectsAbsolute = TRUE, exogenousEffectsScaling = "none", value = "difference('age')")
 )
-options$actorDataList <- list(list(actorData = testthat::test_path("team4_attributes_actor2.txt"), value = "#"))
+options$actorDataList <- list(list(actorData = fixturePath("team4_attributes_actor2.txt"), value = "#"))
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("team4_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("team4_events.csv"), options)
 
 test_that("Coefficient estimates tie model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTable"]][["data"]]
@@ -778,7 +780,7 @@ options$residualPlotSelect <- list(list(includePlotEffect = TRUE, value = "Indeg
                                    list(includePlotEffect = TRUE, value = "Inertia"))
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("team4_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("team4_events.csv"), options)
 
 
 test_that("Indegree sender plot matches", {
@@ -831,7 +833,7 @@ options$residualPlotSelect <- list(list(includePlotEffect = TRUE, value = "Indeg
                                    list(includePlotEffect = TRUE, value = "Outdegree sender"))
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("team4_events.csv"), options, makeTests = FALSE)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("team4_events.csv"), options, makeTests = FALSE)
 
 test_that("titleless-plot-4 matches", {
   plotName <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_plotContainer"]][["collection"]][["mainContainer_plotContainer_residualsContainerReceiver"]][["collection"]][["mainContainer_plotContainer_residualsContainerReceiver_indegreeReceiver"]][["data"]]
@@ -884,10 +886,10 @@ options$regularizationSeed <- 1234
 options$regularizationIterations <- 2000
 options$regularizationCiLevel <- .95
 options$riskset <- "manual"
-options$dyadInclude <- testthat::test_path("history_dyads_include.csv")
+options$dyadInclude <- fixturePath("history_dyads_include.csv")
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("history_events.csv"), options, makeTests = FALSE)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("history_events.csv"), options, makeTests = FALSE)
 
 
 test_that("Regularization results tie model table results match", {
@@ -927,7 +929,7 @@ options$endogenousEffects <- list(list(value = "inertia", translatedName = "Iner
                                        endogenousEffectsUnique = FALSE, endogenousEffectsScaling = "none",
                                        endogenousEffectsConsiderType = "separate"))
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("history_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("history_events.csv"), options)
 
 test_that("Coefficient estimates separate-type tie model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTable"]][["data"]]
@@ -954,7 +956,7 @@ options$endogenousEffects <- list(list(value = "inertia", translatedName = "Iner
                                        endogenousEffectsUnique = FALSE, endogenousEffectsScaling = "none",
                                        endogenousEffectsConsiderType = "interact"))
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("history_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("history_events.csv"), options)
 
 test_that("Coefficient estimates interact-type tie model table results match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTable"]][["data"]]
@@ -993,7 +995,7 @@ options$timepointInputUpper <- "Inf"
 options$regularization <- ""
 options$extendRisksetByType <- TRUE
 
-options$actorDataList <- list(list(actorData = testthat::test_path("history_info_actor.csv"), value = "#"))
+options$actorDataList <- list(list(actorData = fixturePath("history_info_actor.csv"), value = "#"))
 options$exogenousEffectsTableActors <- list(list(minimum = TRUE, value = "age"))
 options$specifiedExogenousEffects <- list(
   list(exogenousEffectsAbsolute = FALSE, exogenousEffectsScaling = "none", value = "minimum('age')")
@@ -1007,7 +1009,7 @@ options$interactionEffects <- list(
 )
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("history_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("history_events.csv"), options)
 
 test_that("Coefficient estimates for an interaction with a multi-type endo effect match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTable"]][["data"]]
@@ -1044,7 +1046,7 @@ options$diagnosticPlotWaitTime <- FALSE
 options$diagnosticPlotRecall <- TRUE
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("history_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("history_events.csv"), options)
 
 test_that("Recall plot matches (tie model)", {
   plotName <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_plotContainer"]][["collection"]][["mainContainer_plotContainer_recallContainer"]][["collection"]][["mainContainer_plotContainer_recallContainer_tie"]][["data"]]
@@ -1072,7 +1074,7 @@ options$diagnosticPlotWaitTime <- FALSE
 options$diagnosticPlotRecall <- TRUE
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("history_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("history_events.csv"), options)
 
 test_that("Recall plot matches (actor model, sender)", {
   plotName <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_plotContainer"]][["collection"]][["mainContainer_plotContainer_recallContainer"]][["collection"]][["mainContainer_plotContainer_recallContainer_sender"]][["data"]]
@@ -1103,10 +1105,10 @@ options$endogenousEffects <- list(list(value = "inertia", translatedName = "Iner
                                        endogenousEffectsConsiderType = "ignore"))
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("history_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("history_events.csv"), options)
 
 # same data, every timestamp shifted by a constant: the fit must not move
-shiftedEvents <- read.csv(testthat::test_path("history_events.csv"))
+shiftedEvents <- read.csv(fixturePath("history_events.csv"))
 shiftedEvents$time <- shiftedEvents$time + 2e5
 shiftedPath <- file.path(tempdir(), "history_events_shifted.csv")
 write.csv(shiftedEvents, shiftedPath, row.names = FALSE)
@@ -1116,7 +1118,7 @@ resultsShifted <- jaspTools::runAnalysis("relationalEventModeling", shiftedPath,
 
 test_that("Model is fitted from the second event onwards", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_modelFitContainer"]][["collection"]][["mainContainer_modelFitContainer_modelFitTable"]][["data"]]
-  nEvents <- nrow(read.csv(testthat::test_path("history_events.csv")))
+  nEvents <- nrow(read.csv(fixturePath("history_events.csv")))
   testthat::expect_equal(table[[1]][["df"]], nEvents - 1)
 })
 
@@ -1146,7 +1148,7 @@ options$endogenousEffects <- list(list(value = "inertia", translatedName = "Iner
                                        endogenousEffectsConsiderType = "ignore"))
 
 set.seed(1)
-results <- jaspTools::runAnalysis("relationalEventModeling", testthat::test_path("history_events.csv"), options)
+results <- jaspTools::runAnalysis("relationalEventModeling", fixturePath("history_events.csv"), options)
 
 test_that("Coefficient estimates with a saturated active riskset match", {
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_coefficientsContainer"]][["collection"]][["mainContainer_coefficientsContainer_coefficientsTable"]][["data"]]
